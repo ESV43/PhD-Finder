@@ -1,0 +1,6 @@
+{
+  "name": "PhD Finder",
+  "description": "An academic search & scrape companion that aggregates open PhD positions from various sources, including LinkedIn, filtering by field and funding status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

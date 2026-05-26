@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shadow representing depth -->
+    <path
+        android:fillColor="#15000000"
+        android:pathData="M 28,47 L 54,60 L 80,47 L 54,34 Z" />
+        
+    <!-- Main Academic Mortarboard Diamond -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M 24,43 L 54,56 L 84,43 L 54,30 Z" />
+        
+    <!-- Under Skull Cap structure -->
+    <path
+        android:fillColor="#00B0FF"
+        android:pathData="M 39,50 L 39,63 C 39,68 45,71 54,71 C 63,71 69,68 69,63 L 69,50 C 64,54 59,55 54,55 C 49,55 44,54 39,50 Z" />
+        
+    <!-- Tassel hanging from center -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M 54,43 L 23,43 L 20,54 L 23,54 Z" />
+        
+    <!-- Tassel Button at center -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M54,41A2,2 0,1 1,50 41A2,2 0,1 1,54 41" />
+        
+    <!-- Search Magnifier Node overlay representing scouting finding -->
+    <path
+        android:fillColor="#00B0FF"
+        android:pathData="M 72,62 A 6,6 0,1 1,60 62 A 6,6 0,1 1,72 62" />
+    <path
+        android:strokeColor="#00B0FF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M 68,66 L 75,73" />
+</vector>
